@@ -3,7 +3,7 @@ from matplotlib import pyplot as plt
 
 
 def new_pole(pole):
-    n = np.zeros((rows, cols), dtype=int)
+    n = np.zeros((rows + 2, cols + 2), dtype=int)
     new_p = n.copy()
     for i in range(rows - 2):
         for j in range(cols - 2):
